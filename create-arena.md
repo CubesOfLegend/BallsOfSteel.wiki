@@ -15,9 +15,15 @@
        /bos setbounds <arene> high
        /bos setbounds <arene> low
 
-6 - placer les bordures de la zone de depot.
+6 - placer les bordures de la zone de centre
        /bos setcenterbounds <arene> high
        /bos setcenterbounds <arene> low
+
+6 - placer les bordures de la zone de depot
+       /bos setdepotbounds <arene> rouge high
+       /bos setdepotbounds <arene> rouge low
+       /bos setdepotbounds <arene> bleu high
+       /bos setdepotbounds <arene> bleu low
 
 7 - placer les bordures des spawn d'équipe
        /bos setteamsbounds <arene> rouge low
@@ -29,8 +35,12 @@
 9 - sauvegarder l'arène
        /bos savearena <arene>
 10 - définir les paramètres d'équipe
-       /bos setminplayer BoS2 
-
+       /bos setminplayers BoS2 4 
+       /bos setmaxplayers BoS2 12
+       /bos setteamminplayers BoS2 rouge 1 
+       /bos setteammaxplayers BoS2 rouge 3
+       /bos setteamminplayers BoS2 rouge 1
+       /bos setteammaxplayers BoS2 rouge 3
 
 
 10 - créer le panneau au lobby contant: 
