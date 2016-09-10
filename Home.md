@@ -4,5 +4,5 @@
 
 ## Tutoriaux
 
-[[Creation d'une arène|creation-arene]
+[[Creation d'une arène|create-arena]]
 
