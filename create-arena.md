@@ -1,13 +1,21 @@
 
-1 - Placer les différents spawns de l'arène  
-       `/bos setspawn <arene> rouge`
-       `/bos setspawn <arene> bleu`
-       `/bos setspawn <arene> jaune`
-       `/bos setspawn <arene> vert`
- 
-2 - Placer le lobby de l'arène  /bos setlobby <arene> 
+1. Placer les différents spawns de l'arène  
 
-3 - Placer le mainlobby du serveur  /bos setmainlobby <arene> 
+`/bos setspawn <arene> rouge`
+
+`/bos setspawn <arene> bleu`
+
+`/bos setspawn <arene> jaune`
+
+`/bos setspawn <arene> vert`
+ 
+2. Placer le lobby de l'arène
+  
+`/bos setlobby <arene>`
+
+3. Placer le mainlobby du serveur  
+
+`/bos setmainlobby <arene>`
 
 4 - Sauvegarder l'arène  /bos savearena <arene> 
 
