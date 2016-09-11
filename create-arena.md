@@ -28,6 +28,8 @@
 
 `/bos setcenterbounds <arene> low`
 
+_/!\ Hauteur de la zone à prendre en compte pour que les équipes puisse interagir ou taper au dessus ou en dessous de la zone de centre._
+
 * placer les bordures de la zone de depot Dans cette zone, seuls les membres de l'équipe ont accès aux coffres
 
 `/bos setdepotbounds <arene> rouge high`
@@ -38,11 +40,15 @@
 
 `/bos setdepotbounds <arene> bleu low`
 
+_/!\ Hauteur de la zone à prendre en compte pour que les équipes puisse interagir ou taper au dessus ou en dessous des zones de dépôts._
+
 * placer les bordures des spawn d'équipe
 
 `/bos setteamsbounds <arene> rouge low`
 
 `/bos setteamsbounds <arene> rouge high`
+
+_Inutile de prendre en compte la hauteur de la zone, un joueur ne pourra pas se déplacer en dessous ou au dessus d'une zone d'équipe._
 
 * changer le nom de l'arène
 
