@@ -72,6 +72,16 @@ _Inutile de prendre en compte la hauteur de la zone, un joueur ne pourra pas se 
 
 `/bos setteammaxplayers <arene> rouge 3`
 
+* définir les items a collecter. Il suffit de prendre dans la main l'item à récolter et taper les commandes suivantes : 
+
+`/bos setitemcollect <arene> rouge`
+
+`/bos setitemcollect <arene> bleu`
+
+`/bos setitemcollect <arene> jaune`
+
+`/bos setitemcollect <arene> vert`
+
 * créer le panneau au lobby contant: 
 
 `ligne1: [BallsOfSteel]`
