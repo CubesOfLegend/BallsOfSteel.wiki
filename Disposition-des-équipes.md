@@ -1,4 +1,3 @@
-# Disposition des équipes et auto-équilibrage
 ## Définition du nombre de joueurs par équipe
 
 Lorsque l'arène est configurée, différents joueurs pourront y accéder en passant par le lobby de l'arène.
@@ -15,7 +14,7 @@ Au bout des 30 secondes (Au lancement du jeu), en fonction du nombre de spawns d
 
 Le nombre de joueurs par équipe étant défini, et les joueurs ayant choisi leur équipe un ré-équilibrage peut arrivé si certaines teams ne sont pas complètes.
 
-**Exemple**
+**_Exemple_**
 
  On considère 9 joueurs A, B, C, D, E, F, G, H, I
  Nombre de joueurs par team défini automatiquement à 2
