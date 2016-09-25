@@ -16,22 +16,21 @@ Le nombre de joueurs par équipe étant défini, et les joueurs ayant choisi leu
 
 **Exemple**
 
-> * On considère 9 joueurs A, B, C, D, E, F, G, H, I
-> * Nombre de joueurs par team défini automatiquement à 2
-> Disposition avant équilibrage :
-> Equipe bleu  : A, B, C  
-> Equipe jaune : D
-> Equipe verte : E I
-> Equipe rouge : F
-> Sans équipe : G H
+ On considère 9 joueurs A, B, C, D, E, F, G, H, I
+ Nombre de joueurs par team défini automatiquement à 2
 
-> Disposition après équilibrage :
+  Disposition avant équilibrage :
+*  Equipe bleu  : A, B, C  
+*  Equipe jaune : D
+*  Equipe verte : E I
+*  Equipe rouge : F
+*  Sans équipe : G H
 
-> Equipe bleu  : A, B,   
-> Equipe jaune : D, C
-> Equipe verte : E I
-> Equipe rouge : F G
-> Sans équipe  : H (Renvoyé au lobby principal)
+ Disposition après équilibrage :
+*  Equipe bleu  : A, B,   
+*  Equipe verte : E I
+*  Equipe rouge : F G
+*  Sans équipe  : H (Renvoyé au lobby principal)
 
 Le premier joueur à être déplacé est le C, il a choisi une team, le second joueur à être déplacé est le G car plus de joueurs n'ayant choisi de team sont disponibles et il a rejoint l'arène avant H.
 H reste sans équipe puisque toutes les équipes sont complètes.
