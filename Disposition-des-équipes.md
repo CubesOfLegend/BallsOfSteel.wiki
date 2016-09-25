@@ -16,8 +16,8 @@ Le nombre de joueurs par équipe étant défini, et les joueurs ayant choisi leu
 
 **Exemple**
 
-> On considère 9 joueurs A, B, C, D, E, F, G, H, I
-> Nombre de joueurs par team défini automatiquement à 2
+> * On considère 9 joueurs A, B, C, D, E, F, G, H, I
+> * Nombre de joueurs par team défini automatiquement à 2
 > Disposition avant équilibrage :
 > Equipe bleu  : A, B, C  
 > Equipe jaune : D
