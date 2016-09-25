@@ -4,7 +4,7 @@ Lorsque l'arène est configurée, différents joueurs pourront y accéder en pas
 
 Un compte à rebours de 30 secondes est lancé dès que le nombre de joueurs minimum (Défini par /bos setminplayers) est atteint.
 
-> Il faut savoir que le compte à rebours n'est pas réinitialiser à chaque fois qu'un joueur entre dans le lobby de l'arène, c'est à dire que pour une arène ou l'on a défini minimum 4 joueurs. Dès que 4 joueurs on rejoint le lobby de l'arène il reste 30 secondes pour y ajouter 4 joueurs et ainsi faire une partie à 8 joueurs.
+> Il faut savoir que le compte à rebours n'est pas réinitialiser à chaque fois qu'un joueur entre dans le lobby de l'arène, c'est à dire que pour une arène ou l'on a défini minimum 4 joueurs. Dès que 4 joueurs on rejoint le lobby de l'arène il reste 30 secondes pour y ajouter 4 autres joueurs et ainsi faire une partie à 8 joueurs.
 
 Les joueurs ont jusque là choisi n'importe quelle équipe, même compléte.
 
