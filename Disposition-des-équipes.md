@@ -1,4 +1,5 @@
-**Définition du nombre de joueurs par équipe**
+# Disposition des équipes et auto-équilibrage
+## Définition du nombre de joueurs par équipe
 
 Lorsque l'arène est configurée, différents joueurs pourront y accéder en passant par le lobby de l'arène.
 
@@ -10,7 +11,7 @@ Les joueurs ont jusque là choisi n'importe quelle équipe, même compléte.
 
 Au bout des 30 secondes (Au lancement du jeu), en fonction du nombre de spawns d'équipe configuré et du nombre de joueurs disponible (Dans l'arène avec ou sans équipe), le plugin établira un nombre de joueurs par équipe (Multiple du nombre de spawns).
 
-**Auto-équilibrage des équipes**
+## Auto-équilibrage des équipes
 
 Le nombre de joueurs par équipe étant défini, et les joueurs ayant choisi leur équipe un ré-équilibrage peut arrivé si certaines teams ne sont pas complètes.
 
@@ -19,14 +20,14 @@ Le nombre de joueurs par équipe étant défini, et les joueurs ayant choisi leu
  On considère 9 joueurs A, B, C, D, E, F, G, H, I
  Nombre de joueurs par team défini automatiquement à 2
 
-*  **Disposition avant équilibrage** :
+**Disposition avant équilibrage** :
 *  Equipe bleu  : A, B, C  
 *  Equipe jaune : D
 *  Equipe verte : E,I
 *  Equipe rouge : F
 *  Sans équipe : G,H
 
-*  **Disposition après équilibrage** :
+**Disposition après équilibrage** :
 *  Equipe bleu  : A, B,   
 *  Equipe verte : E,I
 *  Equipe rouge : F,G
